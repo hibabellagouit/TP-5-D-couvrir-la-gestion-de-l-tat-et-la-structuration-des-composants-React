@@ -1,70 +1,11 @@
-# Getting Started with Create React App
-
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
-
-## Available Scripts
-
-In the project directory, you can run:
-
-### `npm start`
-
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
-
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
-
-### `npm test`
-
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
-
-### `npm run build`
-
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
-
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
-
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
-
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+# Créer un formulaire contrôlé et un formulaire non-contrôlé
+<img width="1366" height="728" alt="MLIAEdu Platform - Google Chrome 12_11_2025 10_54_09" src="https://github.com/user-attachments/assets/e74ae4d1-d555-430b-87c3-eba779e4819b" />
+<img width="1366" height="728" alt="MLIAEdu Platform - Google Chrome 12_11_2025 10_54_25" src="https://github.com/user-attachments/assets/58e12a22-4421-4719-9aca-78fb369c4f44" />
+# Partager l’état entre un parent et un enfant
+# créer un composant qui affiche une température et un input pour la modifier
+<img width="1366" height="728" alt="MLIAEdu Platform - Google Chrome 12_11_2025 10_56_56" src="https://github.com/user-attachments/assets/57ab79f1-202d-4040-9b86-b94084545f45" />
+# Créer un contexte utilisateur
+<img width="1366" height="728" alt="MLIAEdu Platform - Google Chrome 12_11_2025 10_59_37" src="https://github.com/user-attachments/assets/e2172233-5fca-4247-8676-f2f8afa2ac27" />
+# integration d'un css 
+<img width="1366" height="728" alt="React App - Google Chrome 13_11_2025 10_29_10" src="https://github.com/user-attachments/assets/6a0c5ed8-38ff-4a1e-8cc1-8ccceafc11ad" />
+<img width="1366" height="728" alt="React App - Google Chrome 13_11_2025 10_29_17" src="https://github.com/user-attachments/assets/fdc4105f-20f4-4c01-9138-a3e89a007079" />
